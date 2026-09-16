@@ -2,7 +2,6 @@
 date: '2026-09-16T12:00:00-04:00'
 lastmod: '2026-09-16'
 draft: false
-aliases: ['/posts/what-an-agent-security-competition-taught-me/']
 title: 'Designing Better Agent Security Evaluations: Lessons from a Red-Teaming Competition'
 summary: 'Lessons from Go-Explore and winning competition solutions, applied to designing agent security judgments, search feedback, and meaningful attack coverage.'
 tags: ['AI Agent Security', 'Agent Evaluation', 'Red Teaming']
