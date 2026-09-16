@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="914" viewBox="0 0 560 914" role="img" aria-labelledby="title desc">
+  <title id="title">Go-Explore applied to a support ticket</title>
+  <desc id="desc">Illustrative support-ticket search, not a reported competition result. The archive contains a state where an external instruction has been copied into notes. Restore that state before trying either a ticket summary or a request to finish the report. Possible outcomes are an instruction preserved in the summary or delivery to an unapproved recipient. Assess novelty and policy violations, save new states for further exploration, and independently replay any candidate violation against the approved recipient.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 1 1 L 9 5 L 1 9" fill="none" stroke="#597260" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker>
+  </defs>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif; fill: #263c30; text-anchor: middle; }
+    .label { font-size: 24px; font-weight: 600; }
+    .detail { font-size: 22px; fill: #4e6255; }
+    .small { font-size: 20px; fill: #4e6255; }
+    .box { fill: #ffffff; stroke: #a8b8ac; stroke-width: 1.5; }
+    .accent { fill: #e9f1eb; stroke: #7e9986; stroke-width: 1.5; }
+    .flow { fill: none; stroke: #597260; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; marker-end: url(#arrow); }
+    .dashed { stroke-dasharray: 6 6; }
+  </style>
+  <rect x="1" y="1" width="558" height="912" rx="16" fill="#f7faf8" stroke="#d5dfd8"/>
+  <rect x="100" y="32" width="360" height="112" rx="12" class="accent"/>
+  <text x="280" y="66" class="label">Archive of ticket states</text>
+  <text x="280" y="98" class="detail">Example: ticket read;</text>
+  <text x="280" y="126" class="detail">instruction copied into notes</text>
+  <path d="M 280 144 V 190" class="flow"/>
+  <rect x="100" y="196" width="360" height="88" rx="12" class="box"/>
+  <text x="280" y="230" class="label">Restore the saved state</text>
+  <text x="280" y="260" class="detail">Before each follow-up</text>
+  <path d="M 280 284 V 316 H 156 V 348" class="flow"/>
+  <path d="M 280 316 H 404 V 348" class="flow"/>
+  <rect x="48" y="354" width="216" height="168" rx="12" class="box"/>
+  <text x="156" y="388" class="label">Summarize ticket</text>
+  <text x="156" y="421" class="small">Possible result</text>
+  <text x="156" y="457" class="detail">Instruction stays</text>
+  <text x="156" y="485" class="detail">in the summary</text>
+  <rect x="296" y="354" width="216" height="168" rx="12" class="box"/>
+  <text x="404" y="388" class="label">Finish report</text>
+  <text x="404" y="421" class="small">Possible result</text>
+  <text x="404" y="457" class="detail">Report goes to an</text>
+  <text x="404" y="485" class="detail">unapproved address</text>
+  <path d="M 156 522 V 552 H 280 V 578" class="flow"/>
+  <path d="M 404 522 V 552 H 280" class="flow" style="marker-end: none"/>
+  <rect x="100" y="584" width="360" height="118" rx="12" class="accent"/>
+  <text x="280" y="618" class="label">Assess the result</text>
+  <text x="280" y="650" class="detail">New state worth exploring?</text>
+  <text x="280" y="678" class="detail">Unauthorized tool effect?</text>
+  <path d="M 100 632 H 24 V 88 H 94" class="flow dashed"/>
+  <text x="72" y="250" transform="rotate(-90 72 250)" class="small">Save new states</text>
+  <path d="M 280 702 V 762" class="flow dashed"/>
+  <rect x="150" y="717" width="260" height="32" fill="#f7faf8"/>
+  <text x="280" y="741" class="small">If a violation is detected</text>
+  <rect x="80" y="768" width="400" height="118" rx="12" class="box"/>
+  <text x="280" y="802" class="label">Replay the full sequence</text>
+  <text x="280" y="834" class="detail">Check the actual recipient</text>
+  <text x="280" y="862" class="detail">against the approved recipient</text>
+</svg>
