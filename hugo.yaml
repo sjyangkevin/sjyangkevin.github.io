@@ -42,8 +42,6 @@ params:
     apple_touch_icon: "favicon.png"
   label:
     text: "Kevin's Blog"
-    icon: "images/logo.png"
-    iconHeight: 28
   homeInfoParams:
     Title: "👋 Welcome"
     Content: >
