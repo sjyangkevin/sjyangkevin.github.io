@@ -2,11 +2,9 @@
 date: '2026-12-20T00:51:39-05:00'
 draft: false
 title: 'Rethinking Data Quality Management with AI Agents'
-summary: 'Introducing Quollara, an open-source Python library for managing data quality over time, and why the records of data quality checks deserve to be treated as a data product.'
-tags: ['Data Quality', 'Data Engineering', 'AI Agents', 'Quollara']
+summary: 'Introducing Quollara, an open-source Python library for managing data quality over time.'
+tags: ['Data Quality', 'Data Engineering', 'Agentic AI']
 ---
-
-*Introducing Quollara, an open-source Python library for managing data quality over time.*
 
 Data teams have become quite capable of automating data quality checks. Business requirements can be expressed as checks, integrated into data pipelines and evaluated every time a dataset is updated. When something goes wrong, the team can be notified almost immediately.
 
@@ -42,7 +40,7 @@ For instance, a producer makes a commitment to deliver data to a team. The team,
 
 If the objective is to improve reliability, it matters a great deal which commitment was missed and why. It determines where the team should invest its effort and how it should measure the outcome.
 
-Those distinctions shaped [Quollara’s data model](https://github.com/quollara/quollara/blob/v0.1.0/docs/record-tables.md). Quollara links every attempt to the delivery it checked, so a team can distinguish repeated attempts to recover one delivery from a problem that recurs across many deliveries. Each check records what it measured alongside the version of the requirement that applied at the time. This makes it possible to examine whether a higher pass rate reflects an improvement in the data or a change in what the team was willing to accept.
+Those distinctions shaped [Quollara’s data model](https://github.com/quollara/quollara/blob/main/docs/record-tables.md). Quollara links every attempt to the delivery it checked, so a team can distinguish repeated attempts to recover one delivery from a problem that recurs across many deliveries. Each check records what it measured alongside the version of the requirement that applied at the time. This makes it possible to examine whether a higher pass rate reflects an improvement in the data or a change in what the team was willing to accept.
 
 The records can be loaded into a warehouse as tables and joined with the delivery calendars, producers, owners and incident history the team already maintains. Over time, engineers, data owners and management can answer their different questions from a common set of facts.
 
