@@ -4,10 +4,6 @@ draft: false
 title: 'Rethinking Data Quality Management with AI Agents'
 summary: 'Introducing Quollara, an open-source Python library for managing data quality over time.'
 tags: ['Data Quality', 'Data Engineering', 'Agentic AI']
-cover:
-  image: 'cover.png'
-  relative: true
-  alt: 'Rethinking Data Quality Management with AI Agents, introducing Quollara'
 ---
 
 Data teams have become quite capable of automating data quality checks. Business requirements can be expressed as checks, integrated into data pipelines and evaluated every time a dataset is updated. When something goes wrong, the team can be notified almost immediately.
