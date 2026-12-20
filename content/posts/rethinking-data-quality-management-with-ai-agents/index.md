@@ -56,13 +56,13 @@ Knowing how long comparable incidents took to resolve can help a data owner prov
 
 This is also where I see an opportunity for AI agents.
 
-Much of the procedure for handling a data incident can be standardized. I refer to the process of detecting, triaging, diagnosing, resolving, preventing and reporting on data incidents as the [data incident loop](https://github.com/quollara/quollara/blob/v0.1.0/README.md#the-data-incident-loop).
+Much of the procedure for handling a data incident can be standardized. I refer to the process of detecting, triaging, diagnosing, resolving, preventing and reporting on data incidents as the [data incident loop](https://github.com/quollara/quollara/blob/main/README.md#the-data-incident-loop).
 
 What makes it difficult to automate is the uncertainty involved in deciding how to proceed at each stage.
 
 A failed pipeline can be the result of an unexpected change in the producer’s schema, a problem introduced during the load or an error that prevented the data from being checked. Each calls for a different response. Even an instruction as familiar as looking for similar incidents requires someone to decide which similarities are relevant to the decision at hand.
 
-Some of that uncertainty can be reduced by design. Quollara records the step at which a delivery failed and a [reason code](https://github.com/quollara/quollara/blob/v0.1.0/docs/reasons.md) identifying the type of failure. Applying the same business requirement when the data arrives and again after it is loaded can help establish where the problem was introduced.
+Some of that uncertainty can be reduced by design. Quollara records the step at which a delivery failed and a [reason code](https://github.com/quollara/quollara/blob/main/docs/reasons.md) identifying the type of failure. Applying the same business requirement when the data arrives and again after it is loaded can help establish where the problem was introduced.
 
 Other questions require further investigation. The team may be able to establish exactly how a file differs from the agreed schema long before the producer can explain why it changed or confirm when a replacement will arrive. The first finding is already useful to the data owner while the other two questions remain open.
 
